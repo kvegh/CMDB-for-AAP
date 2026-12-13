@@ -1,5 +1,19 @@
 # Design decisions history
 
+## Publish the retained CMDB planning requirement — 2026-12-13 14:39 CET
+
+Documentation commit `12595c4c16c4737f78c600e0346eca209b58b153` clarifies the
+existing TODO and README: the temporary registry is interim, and a proper CMDB
+replacement still needs product/source, integration and migration consultation.
+After a normal SSH push, an independent remote-main lookup matched that exact
+commit. Scoped documentation, relative-link and whitespace checks passed.
+
+This publication implements only the requested project-information transfer.
+No product or permanent source is selected, no encrypted record is migrated,
+and no live platform or deployed-functional verification is claimed. Existing
+identities and consumers remain preserved. Transferred tracker-record closure
+is a separate audit step.
+
 ## Preserve the pending CMDB replacement request — 2026-12-13 14:33 CET
 
 During the user-requested unfinished-record review, the existing TODO already
