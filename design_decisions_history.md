@@ -1,5 +1,24 @@
 # Design decisions history
 
+## Preserve the pending CMDB replacement request — 2026-12-13 14:33 CET
+
+During the user-requested unfinished-record review, the existing TODO already
+covered the authoritative record, CaC boundary and possible consumers. It did not
+explicitly preserve the user's request to replace the temporary registry with a
+proper CMDB, or the consultation required before choosing a product/source,
+integration, data model or migration. Add that context to the existing TODO and
+README rather than creating another backlog or selecting an implementation.
+
+The current Git snapshot remains interim. Future migration must preserve actual
+identities, reservations, routing, needed history and consumers. AutoDeploy's
+separately approved operational lifecycle/VM-consumer state is not replaced by
+this proposal. Earlier flavour descriptions remain exploratory alternatives.
+
+Prepared documentation only; publication and transferred tracker closure are
+pending. No product, architecture, infrastructure change, credential, AAP object
+or new verification result is selected or claimed. The original request's exact
+discussion time is unavailable; the heading records documentation time.
+
 ## Reconstructed initial project boundary — 2026-11-01 CET
 
 - At 21:43:18 CET, commit

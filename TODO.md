@@ -3,6 +3,19 @@
 Moved out of the `AAP-advanced-features` umbrella, which had no repository to
 own this.
 
+## Replace the temporary registry — future planning
+
+- [ ] Review the user's request for a proper CMDB to replace the temporary
+      instance/host registry. The encrypted Git snapshot is an interim record,
+      not a selected permanent replacement. Agree the product or authoritative
+      source, data model, integration and migration with the user before
+      implementation; the flavour descriptions below do not settle that choice.
+- [ ] Inventory actual registry consumers and plan a verified migration that
+      preserves existing instance identities, reservations, routing and needed
+      history. Do not replace AutoDeploy's separately approved lifecycle state
+      or shared VM consumer registry merely because both hold identity data.
+      This backlog item authorizes no product, new service, access or live change.
+
 ## The goal
 
 Any change to any platform is declared in the CMDB first, then carried out by

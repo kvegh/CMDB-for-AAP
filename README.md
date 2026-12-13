@@ -42,6 +42,14 @@ Early. `git-cmdb/` holds the first real record, carried over from the
 `AAP-advanced-features` umbrella where it had no proper home. The other two
 flavours are directories and intent so far. See [TODO.md](TODO.md).
 
+The existing encrypted Git record is interim. The user's request for a proper
+CMDB replacement remains future planning work: product/source selection, data
+model, integration and migration need consultation before implementation. The
+three flavours illustrate alternatives; none is silently selected as the
+permanent source of truth. Preserve current identities, reservations, routing
+and actual consumers while planning that transition. AutoDeploy's separately
+approved operational lifecycle/VM-consumer state is outside this proposal.
+
 ## Secrets
 
 Environment-specific values stay ansible-vault encrypted. No plaintext
