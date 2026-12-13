@@ -9,6 +9,22 @@ The point is not to build a CMDB product. It is to have one place that answers
 "what is this host, what is it for, and how does AAP reach it", and to compare
 how that question is best answered in a customer environment.
 
+## AAP project label
+
+The user-selected Controller project label is **`cmdb`** (decision recorded on
+2026-12-13 CET). Use it on this project's owned job templates, workflow job
+templates, inventories and schedules when those objects exist. SCM Project objects
+themselves do not support these labels.
+
+The project remains at the first encrypted Git record and early design stage. The
+ServiceNow and generated-facts variants, programmatic consumption and deployed
+verification remain unimplemented or unverified.
+
+This documentation selects the name only: it creates no AAP objects, does not
+deploy this project and does not claim that a live label has been applied. See
+[the decision history](design_decisions_history.md) for the scope and retained
+limitations.
+
 ## Flavours
 
 | Directory | Flavour | Idea |
