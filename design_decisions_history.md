@@ -1,5 +1,11 @@
 # Design decisions history
 
+## Keep the replacement TODO concise — 2026-12-13 14:41 CET
+
+The user requires high-level TODO summaries. Condense the replacement item to
+its goal, consultation/preservation constraints and migration finish check;
+existing README/history retain the context. No implementation is selected.
+
 ## Publish the retained CMDB planning requirement — 2026-12-13 14:39 CET
 
 Documentation commit `12595c4c16c4737f78c600e0346eca209b58b153` clarifies the
