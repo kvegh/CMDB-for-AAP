@@ -1,5 +1,11 @@
 # Design decisions history
 
+## Publish concise replacement TODO — 2026-12-13 14:43 CET
+
+Commit `d8152884ef1353a5a6afe9ed58b8f903e8604f91` was independently matched
+on remote main after SSH push. Documentation checks passed; the four-line
+summary preserves consultation and migration constraints. No runtime change.
+
 ## Keep the replacement TODO concise — 2026-12-13 14:41 CET
 
 The user requires high-level TODO summaries. Condense the replacement item to
